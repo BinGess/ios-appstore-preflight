@@ -1,0 +1,1 @@
+No login required. To test Pro features, tap Settings -> Upgrade -> Start Free Trial using Sandbox StoreKit. All timers and Live Activities work offline.

@@ -1,0 +1,2 @@
+- Added StandBy & Lock Screen Live Activities
+- Faster iCloud sync and improved dark mode contrast
