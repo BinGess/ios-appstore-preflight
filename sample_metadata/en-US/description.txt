@@ -1,0 +1,7 @@
+FocusMint helps you build calm, repeatable deep-work sessions without noisy gamification or cluttered dashboards.
+
+KEY FEATURES
+- Clean Pomodoro & custom focus timers with Live Activities
+- Daily habit streaks and gentle session reflections
+- iCloud sync across iPhone and iPad
+- Zero ads, zero tracking, privacy-first by design
