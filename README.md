@@ -5,6 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#requirements)
+[![Try Online](https://img.shields.io/badge/Web_Tool-Try_in_Browser-111827.svg)](https://appstore-preflight.apps.grok.bot)
+
+> **No Python handy?** Run the same metadata, 100-char keyword, and `es-MX` cross-localization checks instantly in your browser (zero signup): **[appstore-preflight.apps.grok.bot](https://appstore-preflight.apps.grok.bot)**
 
 ![Terminal preview of the App Store pre-flight report](assets/preview-cli.svg)
 
@@ -140,6 +143,12 @@ This repo is free and MIT-licensed, and it stays that way. The **Pro Kit** is an
 - **Get the Pro Kit ($19 Solo / $29 Studio):** https://baibin5.gumroad.com/l/ship-to-app-store
 - **Prefer a ZIP download of this free CLI?** The same Lite edition is on Gumroad as pay-what-you-want ($0+): https://baibin5.gumroad.com/l/ios-preflight-lite
 
+## Guides
+
+- **[The Indie iOS Pre-Flight Checklist (Guideline 2.1 / 3.1.2 / PrivacyInfo)](https://dev.to/bin_bai/the-indie-ios-pre-flight-checklist-catching-guideline-21-312-and-privacyinfoxcprivacy-2okn)** — the rejection traps this linter is built to catch, and how to fix each one.
+- **[How Apple's es-MX Cross-Localization Doubles Your US App Store Keywords](https://dev.to/bin_bai/how-apples-es-mx-cross-localization-doubles-your-us-app-store-keywords-with-a-free-100-char-421b)** — using the US-indexed Spanish (Mexico) locale for a second 100-character keyword field.
+- **[Free browser pre-flight tool](https://appstore-preflight.apps.grok.bot)** — the same checks with no install and no signup.
+
 ## Contributing
 
 Issues and pull requests are welcome, especially for new screenshot sizes, more locales' stopword lists, or edge cases in `PrivacyInfo.xcprivacy` parsing.
@@ -149,4 +158,3 @@ Issues and pull requests are welcome, especially for new screenshot sizes, more 
 [MIT](LICENSE) © 2026 bin bai
 
 *Not affiliated with or endorsed by Apple Inc. App Store and App Store Connect are trademarks of Apple Inc.*
-
